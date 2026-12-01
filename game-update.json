@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "gameCode": 250513,
+  "gameCode": 250515,
   "minApkCode": 250500,
-  "bytes": 18012127,
-  "htmlBytes": 24272293,
-  "sha256": "653ed7471554ca07981459de83cac41e890d8360c69c075945bac42e8e8134dd",
-  "htmlSha256": "644627f32a618a7b7217b7425ecbc62a66c5180f1bd6957c8bb3585cfaa17558",
-  "signature": "xtWRujk7PDwqP3HrE5ZZiU/z7Of1nlHZAzk1tbtN6mLajlHgbJjff3fSLBf7MAuEmhr6MK3Ceaj0ky1loUNuX3FFgML230VTV5+IQX5g7FLEMbfVaTnifX40r6am+RQwPNHBM2xDf7XwhmjX/zAK6tW6y3wtgwYCoxjGm7pao1efE15rZFJr8G/ALB4wcymcT/qz3/dhdE2axjICK6ydNsto5Enlu25+Twp57Pp3QGAqBledJ0TCSs4xQMtw6KiLceyim+EPIsNoEaJkAT6aw64Y6Nl1CyENHGA8leNGdzJZC6waEUJGGc3jvqNecRWOItFuYLvSE/qwY2CQtZYYzJuCQ8nSNvEnpAgZUhwx18EOt8JCpzBQu6WdosP1LvgWXHjlr/mfUVzBJsU3ar72AswpzbVbtfo6RYX02y0SEulg0v3MiawRts3Jyqz+i7AXIDni2XnL6YdaBzRZQx7VqSwqOqvmAwfon0/6jyn3sxSW2zsr/F4Nh+jPuFtmFqmy"
+  "bytes": 18011869,
+  "htmlBytes": 24273272,
+  "sha256": "6afb22c4353776efa03d0d270a447fc67172aebb48b145f8d37e28ed084f8e9d",
+  "htmlSha256": "b4cf0b616333e9fbbf90a3f71a5e674ea54f211712a1b7b6b311ed9c6722e25e",
+  "signature": "RIv+hRzSq1ygiAGDT8y6PLiN+zEqOvvzUJVbjyHLrSgvU9f3yD7FSixHnQ3O5/5Vg25soWzt+jFT9KspzjICxovlZnNsTNbloNhEpqW+OixA7A0XX1yAsXFu/Lgsdf3c6dGr0YvB0nJ5f4E4kgJFw37+O6180bxw2T2H9t0/GNCUlB78lcMqINveUuUXZTQvdAglZrFCNSlt+bFWPuuIiAzVBhj72MxPBAJ7noN7KTl17q4hnadxEGgLD3uNWelGS9P8h5y/Sxr8LxGu/IVOahWQHgStBrclp+suv9MiTfDQB2Mc0es/kMDDF2eKK2PIMLygDE5bwTAH/47Xggm4P5l05Wrlk+gFZjMWOtDld8obioLW2ZhyWjqiSUUjnxp6d9AzaeOhQA+nSrKdrNxueLc8eizSqLYzz3qYObfB6rPC/VvYtTeUlprHw3gZNKFW2DmaExOdoWfvPl5eddhd1vBKELry3ab3XAPjYX9/GK+Wvbq/F8msCDNHVRu369CI"
 }
